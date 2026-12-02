@@ -150,17 +150,20 @@
     "2018-08": 0.8261,
     "2026-10": 0.996
   },
-  "data_through": "2026-10",
+  "data_through": "2026-11",
   "universe": {
     "securities": 835,
     "with_cik": 626
   },
-  "live": {},
+  "live": {
+    "first_month": "2026-11",
+    "months_with_returns": 0
+  },
   "gates": [
     [
       "month_closed",
       true,
-      "2026-10 ends 2026-10-31, today is 2026-11-20"
+      "2026-11 ends 2026-11-30, today is 2026-12-02"
     ],
     [
       "member_count",
@@ -170,12 +173,12 @@
     [
       "price_coverage",
       true,
-      "99.6% of members priced (min 95%)"
+      "99.8% of members priced (min 95%)"
     ],
     [
       "max_abs_return",
       true,
-      "0 members beyond 80% (max 3), largest 45% (max 300%)"
+      "0 members beyond 80% (max 3), largest 79% (max 300%)"
     ],
     [
       "features_built",

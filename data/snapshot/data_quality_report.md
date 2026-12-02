@@ -4,29 +4,29 @@
 
 | Gate | Result | Detail |
 |---|---|---|
-| month_closed | pass | 2026-10 ends 2026-10-31, today is 2026-11-20 |
+| month_closed | pass | 2026-11 ends 2026-11-30, today is 2026-12-02 |
 | member_count | pass | 503 members (allowed 495-510) |
-| price_coverage | pass | 99.6% of members priced (min 95%) |
-| max_abs_return | pass | 0 members beyond 80% (max 3), largest 45% (max 300%) |
+| price_coverage | pass | 99.8% of members priced (min 95%) |
+| max_abs_return | pass | 0 members beyond 80% (max 3), largest 79% (max 300%) |
 | features_built | pass | 503 feature rows for 503 members |
 
 ## Tables
 
 | Table | Rows |
 |---|---:|
-| dim_month | 197 |
+| dim_month | 198 |
 | dim_security | 835 |
 | dim_sector | 12 |
-| fact_membership | 98,925 |
-| fact_prices | 145,827 |
-| fact_fundamentals | 298,874 |
-| fact_features | 98,925 |
-| fact_predictions | 71,553 |
-| fact_holdings | 8,300 |
+| fact_membership | 99,428 |
+| fact_prices | 146,330 |
+| fact_fundamentals | 299,057 |
+| fact_features | 99,428 |
+| fact_predictions | 72,055 |
+| fact_holdings | 8,350 |
 | fact_performance | 660 |
 | fact_factors | 208 |
-| fact_shap | 10,005 |
-| fact_live | 0 |
+| fact_shap | 10,050 |
+| fact_live | 1 |
 
 ## Survivorship
 
